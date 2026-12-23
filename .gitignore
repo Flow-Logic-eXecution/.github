@@ -1,0 +1,29 @@
+# Dipendenze e build
+node_modules/
+dist/
+.angular/
+target/
+build/
+
+# IDE e sistema
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Segreti e configurazione locale
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+
+# Python (script delle guide)
+__pycache__/
+*.pyc
+
+# File temporanei di Word
+~$*
