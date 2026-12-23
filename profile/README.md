@@ -19,3 +19,7 @@ Un gestionale modulare per persone, magazzino, logistica, vendite, acquisti e fa
 | [`flx-deploy`](https://github.com/Flow-Logic-eXecution/flx-deploy) | Installazione e avvio: Compose, reverse proxy, certificati e backup |
 
 Per segnalare una vulnerabilità: [`SECURITY.md`](https://github.com/Flow-Logic-eXecution/.github/blob/main/SECURITY.md).
+
+## Diritti
+
+© 2026 Progetto FLX. Tutti i diritti riservati.
