@@ -1,3 +1,4 @@
-# File comuni a tutti i repository: ogni modifica richiede l'approvazione del proprietario (ADR-0009, ADR-0019).
+# File comuni a tutti i repository: ogni modifica richiede l'approvazione di uno dei due proprietari,
+# diverso da chi l'ha proposta (ADR-0009, ADR-0019).
 
-*    @Giacomo-Bruzzone8
+*    @Giacomo-Bruzzone8 @rabellinonico
